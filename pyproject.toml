@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Telugu"
+version = "0.1.0"
+description = "తెనుగు (Telugu) - A functional programming language with Telugu syntax"
+authors = [
+    {name = "Sai Patibandla", email = "sai@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+Telugu = "src.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/saipatibandla/telugu-lang"
