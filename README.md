@@ -1,10 +1,10 @@
-# తెనుగు (Telugu) Programming Language
+# తెలుగు (Telugu) Programming Language
 
 **A functional programming language with Telugu syntax**
 
 ## Overview
 
-తెనుగు (Telugu) is a minimal, elegant functional programming language designed to make programming accessible in Telugu. It features:
+తెలుగు (Telugu) is a minimal, elegant functional programming language designed to make programming accessible in Telugu. It features:
 
 - 🌟 **Pure Telugu Syntax**: All keywords and syntax in Telugu script
 - 🔧 **Functional-First**: Immutability, first-class functions, recursion
@@ -143,7 +143,7 @@ python3 -m src.cli repl
 Example REPL session:
 
 ```
-తెనుగు REPL v0.1.0
+తెలుగు REPL v0.1.0
 నిర్గమించడానికి 'exit' లేదా Ctrl+D టైప్ చేయండి
 
 >>> 2 + 3
@@ -173,7 +173,7 @@ Single-line comments start with `//`:
 
 ## Implementation
 
-తెనుగు is implemented in Python 3.10+ with:
+తెలుగు is implemented in Python 3.10+ with:
 
 - **Lexer**: Tokenizes Telugu Unicode text
 - **Parser**: Recursive descent parser builds AST
